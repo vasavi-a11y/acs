@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Information Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <form id="patientForm">
+            <!-- Demographic Information -->
+            <section class="section">
+                <h2>Demographic Information</h2>
+                <div class="demographic-grid">
+                    <div class="form-group">
+                        <label for="name" class="required">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age" class="required">Age:</label>
+                        <div class="input-with-unit">
+                            <input type="number" id="age" name="age" required>
+                            <span class="unit">yrs</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="gender" class="required">Gender:</label>
+                        <select id="gender" name="gender" required>
+                            <option value="">Select</option>
+                            <option value="M">Male</option>
+                            <option value="F">Female</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mrNo" class="required">MR No:</label>
+                        <input type="text" id="mrNo" name="mrNo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ipNo">IP No:</label>
+                        <input type="text" id="ipNo" name="ipNo">
+                    </div>
+                    <div class="form-group">
+                        <label for="admissionDate" class="required">Admission Date:</label>
+                        <input type="date" id="admissionDate" name="admissionDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dischargeDate">Discharge Date:</label>
+                        <input type="date" id="dischargeDate" name="dischargeDate">
+                    </div>
+                    <div class="form-group">
+                        <label for="consultant" class="required">Consultant:</label>
+                        <input type="text" id="consultant" name="consultant" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone:</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="acsNo">ACS No:</label>
+                        <input type="text" id="acsNo" name="acsNo">
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Clinical Information -->
+            <section class="section">
+                <h2>Clinical Information</h2>
+                <div class="subsection">
+                    <h3>Background:</h3>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-group">
+                            <label>Hypertension</label>
+                            <select name="hypertension" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Diabetes</label>
+                            <select name="diabetes" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Smoking</label>
+                            <select name="smoking" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Renal Failure</label>
+                            <select name="renalFailure" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>COPD</label>
+                            <select name="copd" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>CVA</label>
+                            <select name="cva" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Prior ACS</label>
+                            <select name="priorAcs" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Prior PTCA</label>
+                            <select name="priorPtca" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Prior CABG</label>
+                            <select name="priorCabg" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Presentation Section -->
+                <div class="subsection">
+                    <h3>Presentation:</h3>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-group">
+                            <label>Typical angina</label>
+                            <select name="typicalAngina" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Atypical chest pain</label>
+                            <select name="atypicalPain" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Breathlessness</label>
+                            <select name="breathlessness" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Syncope/Pre-syncope</label>
+                            <select name="syncope" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="pulseRate">Pulse rate:</label>
+                            <input type="number" id="pulseRate" name="pulseRate">
+                        </div>
+                        <div class="form-group">
+                            <label for="sbp">SBP:</label>
+                            <input type="number" id="sbp" name="sbp">
+                        </div>
+                        <div class="form-group">
+                            <label for="dbp">DBP:</label>
+                            <input type="number" id="dbp" name="dbp">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Risk Stratification Section -->
+                <div class="subsection">
+                    <h3>Risk Stratification- TIMI Risk score:</h3>
+                    <div class="risk-grid">
+                        <div class="risk-item">
+                            <label>Age >75 years</label>
+                            <select name="age75" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                            <span class="points">3</span>
+                        </div>
+                        <div class="risk-item">
+                            <label>Age 65 to 74 years</label>
+                            <select name="age65to74" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                            <span class="points">2</span>
+                        </div>
+                        <div class="risk-item">
+                            <label>H/o DM/ HTN/ Angina</label>
+                            <select name="history" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                            <span class="points">1</span>
+                        </div>
+                        <div class="risk-item">
+                            <label>SBP < 100 mmHg</label>
+                            <select name="lowSbp" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                            <span class="points">3</span>
+                        </div>
+                        <div class="risk-item">
+                            <label>Heart Rate > 100/min</label>
+                            <select name="highHr" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                            <span class="points">2</span>
+                        </div>
+                        <div class="risk-item">
+                            <label>Killip Class II to IV</label>
+                            <select name="killipClass" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                            <span class="points">2</span>
+                        </div>
+                        <div class="risk-item">
+                            <label>Ant MI/ LBBB</label>
+                            <select name="antMi" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                            <span class="points">1</span>
+                        </div>
+                        <div class="risk-item">
+                            <label>Weight < 67 kg</label>
+                            <select name="lowWeight" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                            <span class="points">1</span>
+                        </div>
+                        <div class="risk-item">
+                            <label>Time to reperfusion > 4 hrs</label>
+                            <select name="reperfusionTime" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="risk-item">
+                            <label>Presence of at least 3 CHD risk factors</label>
+                            <select name="chdRiskFactors" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+
+                        <div class="risk-item">
+                            <label>Prior coronary stenosis ≥ 50%</label>
+                            <select name="priorStenosis" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="risk-item">
+                            <label>Presence of ST deviation at admission</label>
+                            <select name="stDeviation" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="risk-item">
+                            <label>At least 2 anginal episodes < 24 hrs</label>
+                            <select name="anginalEpisodes" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="risk-item">
+                            <label>Elevated serum cardiac markers</label>
+                            <select name="cardiacMarkers" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Grace Risk Score Section -->
+
+
+                <!-- Other Risk Factors -->
+                <div class="subsection">
+                    <h3>Other Risk Factors:</h3>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-group">
+                            <label>LVF</label>
+                            <select name="lvf" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>VT/VF</label>
+                            <select name="vtvf" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>BBB/CHB</label>
+                            <select name="bbbChb" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Elevated BNP</label>
+                            <select name="elevatedBnp" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>Elevated CRP</label>
+                            <select name="elevatedCrp" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+
+
+            <!-- Treatment Strategy Section -->
+            <section class="section treatment-section">
+                <h2>Treatment</h2>
+                <div class="subsection">
+                    <h3>Treatment Strategy:</h3>
+                    <div class="treatment-options">
+                        <select name="treatmentStrategy" class="choice-select">
+                            <option value="">Select Strategy</option>
+                            <option value="thrombolysis">Thrombolysis</option>
+                            <option value="pami">PAMI</option>
+                            <option value="conservative">Conservative</option>
+                        </select>
+                    </div>
+
+                    <!-- PAMI Details -->
+                    <div class="pami-details">
+                        <h4>PAMI & Thrombolysis Details:</h4>
+                        <div class="treatment-grid">
+                            <div class="form-group">
+                                <label for="doorToBalloon">Door to Balloon Time:</label>
+                                <div class="input-with-unit">
+                                    <input type="number" id="doorToBalloon" name="doorToBalloon">
+                                    <span class="unit">min</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="doorToNeedle">Door to Needle Time:</label>
+                                <div class="input-with-unit">
+                                    <input type="number" id="doorToNeedle" name="doorToNeedle">
+                                    <span class="unit">min</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="vessels">Vessel(s):</label>
+                                <select id="vessels" name="vessels" class="choice-select">
+                                    <option value="">Select Vessel</option>
+                                    <option value="LMCA">LMCA</option>
+                                    <option value="LAD">LAD</option>
+                                    <option value="Diagonal">Diagonal</option>
+                                    <option value="LCX">LCX</option>
+                                    <option value="Ramus">Ramus</option>
+                                    <option value="OM">OM</option>
+                                    <option value="RCA">RCA</option>
+                                    <option value="PDA">PDA</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="segment">Segment:</label>
+                                <select id="segment" name="segment" class="choice-select">
+                                    <option value="">Select Segment</option>
+                                    <option value="proximal">Proximal</option>
+                                    <option value="mid">Mid</option>
+                                    <option value="distal">Distal</option>
+                                    <option value="ostial">Ostial</option>
+                                    <option value="bifurcation">Bifurcation</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Thrombosection:</label>
+                                <select name="thrombosection" class="choice-select">
+                                    <option value="">Select</option>
+                                    <option value="done">Done</option>
+                                    <option value="notDone">Not done</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Stent(s):</label>
+                                <div class="choice-group">
+                                    <select name="stentType" class="choice-select">
+                                        <option value="">Select Type</option>
+                                        <option value="BMS">BMS</option>
+                                        <option value="DES">DES</option>
+                                    </select>
+                                    <select name="stentDiameter" class="choice-select">
+                                        <option value="">Diameter</option>
+                                        <option value="2.0">2.0 mm</option>
+                                        <option value="2.25">2.25 mm</option>
+                                        <option value="2.5">2.5 mm</option>
+                                        <option value="2.75">2.75 mm</option>
+                                        <option value="3.0">3.0 mm</option>
+                                        <option value="3.5">3.5 mm</option>
+                                        <option value="4.0">4.0 mm</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <select name="stentLength" class="choice-select">
+                                        <option value="">Length</option>
+                                        <option value="8">8 mm</option>
+                                        <option value="12">12 mm</option>
+                                        <option value="15">15 mm</option>
+                                        <option value="18">18 mm</option>
+                                        <option value="23">23 mm</option>
+                                        <option value="28">28 mm</option>
+                                        <option value="33">33 mm</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Thrombolysis Drug:</label>
+                                <select name="thrombolyticDrug" class="choice-select">
+                                    <option value="">Select Drug</option>
+                                    <option value="STK">STK</option>
+                                    <option value="UK">UK</option>
+                                    <option value="Reteplase">Reteplase</option>
+                                    <option value="Tenectaplase">Tenectaplase</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="drugDose">Thrombolysis Dose:</label>
+                                <select id="drugDose" name="drugDose" class="choice-select">
+                                    <option value="">Select Dose</option>
+                                    <option value="10">10 mg</option>
+                                    <option value="20">20 mg</option>
+                                    <option value="40">40 mg</option>
+                                    <option value="80">80 mg</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Procedural Success:</label>
+                                <select name="proceduralSuccess" class="choice-select">
+                                    <option value="">Select</option>
+                                    <option value="yes">Yes</option>
+                                    <option value="no">No</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Post-procedure TIMI flow:</label>
+                                <select name="postTIMIflow" class="choice-select">
+                                    <option value="">Select</option>
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Major Complications:</label>
+                                <select name="complications" class="choice-select">
+                                    <option value="">Select Complication</option>
+                                    <option value="none">None</option>
+                                    <option value="tamponade">Tamponade</option>
+                                    <option value="majorBleed">Major bleed</option>
+                                    <option value="stroke">Stroke</option>
+                                    <option value="stentThrombosis">Stent thrombosis</option>
+                                    <option value="mi">MI</option>
+                                    <option value="death">Death</option>
+                                    <option value="emergencyCABG">Emergency CABG</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Coronary Angiogram Section -->
+
+
+
+
+                <!-- Medications Section -->
+                <div class="subsection">
+                    <h3>Drugs:</h3>
+                    <div class="medications-grid">
+                        <div class="form-group">
+                            <label>Beta-blocker</label>
+                            <select name="betaBlocker" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Calcium-channel blocker</label>
+                            <select name="calciumBlocker" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Nitrate</label>
+                            <select name="nitrate" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Nicorandil</label>
+                            <select name="nicorandil" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Ivabradine</label>
+                            <select name="ivabradine" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Ranozolidine</label>
+                            <select name="ranozolidine" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Trimetazidine</label>
+                            <select name="trimetazidine" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Aspirin</label>
+                            <select name="aspirin" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Clopidogrel</label>
+                            <select name="clopidogrel" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Prasugrel</label>
+                            <select name="prasugrel" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Ticagrelor</label>
+                            <select name="ticagrelor" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Heparin strategy</label>
+                            <select name="heparinStrategy" class="choice-select">
+                                <option value="">Select Strategy</option>
+                                <option value="UFH i.v alone">UFH i.v alone</option>
+                                <option value="UFH s.c alone">UFH s.c alone</option>
+                                <option value="LMWH alone">LMWH alone</option>
+                                <option value="UFH i.v+UFH s.c">UFH i.v + UFH s.c</option>
+                                <option value="UFH i.v+LMWH">UFH i.v + LMWH</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Gp2b3a</label>
+                            <select name="gp2b3a" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Bivalirudin</label>
+                            <select name="bivalirudin" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Statin</label>
+                            <select name="statin" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Dose:</label>
+                            <select name="statinDose" class="choice-select">
+                                <option value="">Select Dose</option>
+                                <option value="10">10 mg</option>
+                                <option value="20">20 mg</option>
+                                <option value="40">40 mg</option>
+                                <option value="80">80 mg</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="otherMeds">Any Other:</label>
+                            <input type="text" id="otherMeds" name="otherMeds" placeholder="Specify other medications">
+                        </div>
+                    </div>
+                </div>
+                <!-- Diagnostic Procedures Section -->
+                <section class="section">
+                    <h2>Diagnostic Procedures</h2>
+                    <div class="diagnostic-grid">
+                        <div class="diagnostic-item">
+                            <label>Bed-side echo</label>
+                            <select name="bedsideEcho" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>Departmental echo</label>
+                            <select name="deptEcho" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>Stress Testing</label>
+                            <select name="stressTest" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>Lipid profile</label>
+                            <select name="lipidProfile" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>BNP</label>
+                            <select name="bnp" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>CRP</label>
+                            <select name="crp" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>Trop-T / I</label>
+                            <select name="tropT" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>CPK/ CPK-MB</label>
+                            <select name="cpk" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>RFT</label>
+                            <select name="rft" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>LFT</label>
+                            <select name="lft" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>Electrolytes</label>
+                            <select name="electrolytes" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>Hemogram</label>
+                            <select name="hemogram" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label>CXR</label>
+                            <select name="cxr" class="choice-select">
+                            <option value="">Select</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                        </div>
+                        <div class="diagnostic-item">
+                            <label for="otherDiagnostics">Others:</label>
+                            <input type="text" id="otherDiagnostics" name="otherDiagnostics">
+                        </div>
+                    </div>
+                </section>
+            </section>
+            <!-- Reports Section -->
+            <section class="section">
+                <h2>Reports</h2>
+                <div class="subsection">
+                    <h3>ECG:</h3>
+                    <div class="ecg-grid">
+                        <div class="form-group">
+                            <label for="hr">HR:</label>
+                            <div class="input-with-unit">
+                                <input type="number" id="hr" name="hr">
+                                <span class="unit">bpm</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="avBlock">AV Block:</label>
+                            <select id="avBlock" name="avBlock" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="none">None</option>
+                                <option value="1-degree">1-degree</option>
+                                <option value="2-degree">2-degree</option>
+                                <option value="chb">CHB</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bbb">BBB:</label>
+                            <select id="bbb" name="bbb" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="rbbb">RBBB</option>
+                                <option value="lbbb">LBBB</option>
+                                <option value="indeterminate">Indeterminate</option>
+                                <option value="none">None</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="qWaves">Q waves:</label>
+                            <select id="qWaves" name="qWaves" class="choice-select wide-select">
+                                <option value="">Select</option>
+                                <option value="none">None</option>
+                                <option value="inferior">Inferior</option>
+                                <option value="antero-septal">Antero-septal</option>
+                                <option value="anterior">Anterior</option>
+                                <option value="anterolateral">Anterolateral</option>
+                                <option value="lateral">Lateral</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="stDep">ST dep:</label>
+                            <select id="stDep" name="stDep" class="choice-select wide-select">
+                                <option value="">Select</option>
+                                <option value="none">None</option>
+                                <option value="inferior">Inferior</option>
+                                <option value="antero-septal">Antero-septal</option>
+                                <option value="anterior">Anterior</option>
+                                <option value="anterolateral">Anterolateral</option>
+                                <option value="lateral">Lateral</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="tInv">T inv:</label>
+                            <select id="tInv" name="tInv" class="choice-select wide-select">
+                                <option value="">Select</option>
+                                <option value="none">None</option>
+                                <option value="inferior">Inferior</option>
+                                <option value="antero-septal">Antero-septal</option>
+                                <option value="anterior">Anterior</option>
+                                <option value="anterolateral">Anterolateral</option>
+                                <option value="lateral">Lateral</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="rhythm">Rhythm:</label>
+                            <select id="rhythm" name="rhythm" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="nsr">NSR</option>
+                                <option value="af">AF</option>
+                                <option value="svt">SVT</option>
+                                <option value="vt">VT</option>
+                                <option value="vf">VF</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="ecgOther">Any other:</label>
+                            <input type="text" id="ecgOther" name="ecgOther">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3>Echo:</h3>
+                    <textarea id="echoReport" name="echoReport" rows="4" placeholder="Enter Echo report details"></textarea>
+                    <div class="echo-fields">
+                        <div class="echo-row">
+                            <div class="form-group">
+                                <label for="ef">EF:</label>
+                                <div class="input-with-unit">
+                                    <input type="number" id="ef" name="ef" min="0" max="100">
+                                    <span class="unit">%</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="lvFunction">LV Function:</label>
+                                <select id="lvFunction" name="lvFunction" class="choice-select">
+                                    <option value="">Select</option>
+                                    <option value="normal">Normal</option>
+                                    <option value="mild">Mild LVD</option>
+                                    <option value="mod">Mod. LVD</option>
+                                    <option value="sev">Sev. LVD</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="rwma">RWMA:</label>
+                                <input type="text" id="rwma" name="rwma" placeholder="e.g. LAD/RCA/LCX territory">
+                            </div>
+                        </div>
+
+                        <div class="echo-row">
+                            <div class="form-group">
+                                <label for="mrEcho">MR:</label>
+                                <select id="mrEcho" name="mrEcho" class="choice-select">
+                                    <option value="">Select</option>
+                                    <option value="none">None</option>
+                                    <option value="mild">Mild</option>
+                                    <option value="mod">Moderate</option>
+                                    <option value="sev">Severe</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="a">A:</label>
+                                <input type="text" id="a" name="a">
+                            </div>
+                            <div class="form-group">
+                                <label for="dt">DT:</label>
+                                <input type="text" id="dt" name="dt">
+                            </div>
+                        </div>
+
+                        <div class="echo-row">
+                            <div class="form-group">
+                                <label for="eWave">E:</label>
+                                <input type="text" id="eWave" name="eWave">
+                            </div>
+                            <div class="form-group">
+                                <label for="tapsv">TAPSV:</label>
+                                <input type="text" id="tapsv" name="tapsv">
+                            </div>
+                            <div class="form-group">
+                                <label for="echoOthers">Others:</label>
+                                <input type="text" id="echoOthers" name="echoOthers" placeholder="Specify others">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Blood Investigations Section -->
+            <div class="subsection">
+                <h3>Blood Investigations:</h3>
+                <div class="investigations-grid">
+                    <div class="form-group">
+                        <label for="hemoglobin">Hemoglobin:</label>
+                        <div class="input-with-unit">
+                            <input type="number" id="hemoglobin" name="hemoglobin" step="0.1">
+                            <span class="unit">gm%</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="creat">Creat:</label>
+                        <div class="input-with-unit">
+                            <input type="number" id="creat" name="creat" step="0.1">
+                            <span class="unit">mg/dl</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="tropI">Trop-I:</label>
+                        <input type="text" id="tropI" name="tropI">
+                    </div>
+                    <div class="form-group">
+                        <label for="cpk">CPK:</label>
+                        <input type="text" id="cpk" name="cpk">
+                    </div>
+                    <div class="form-group">
+                        <label for="ckMb">CK-MB:</label>
+                        <input type="text" id="ckMb" name="ckMb">
+                    </div>
+                    <div class="form-group">
+                        <label for="na">Na:</label>
+                        <input type="text" id="na" name="na">
+                    </div>
+                    <div class="form-group">
+                        <label for="k">K:</label>
+                        <input type="text" id="k" name="k">
+                    </div>
+                    <div class="form-group">
+                        <label for="rbsAdmission">RBS at admission:</label>
+                        <input type="text" id="rbsAdmission" name="rbsAdmission">
+                    </div>
+                </div>
+            </div>
+            <div class="subsection">
+                <h3>Coronary Angiogram:</h3>
+                <div class="angio-grid">
+                    <div class="form-group">
+                        <label for="angioDone">Status:</label>
+                        <select id="angioDone" name="angioDone" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="done">Done</option>
+                                <option value="notDone">Not done</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="angioResult">If done:</label>
+                        <select id="angioResult" name="angioResult" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="normal">Normal</option>
+                                <option value="1vd">1-VD</option>
+                                <option value="2vd">2-VD</option>
+                                <option value="3vd">3-VD</option>
+                                <option value="lmca">LMCA</option>
+                            </select>
+                    </div>
+                </div>
+            </div>
+            <!-- Invasive Procedures Section -->
+            <div class="subsection">
+                <h3>Invasive Procedures:</h3>
+                <div class="procedures-grid">
+                    <div class="checkbox-group">
+                        <label>CAG</label>
+                        <select name="cag" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>IABP</label>
+                        <select name="iabp" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>Invasive Ventilation</label>
+                        <select name="invasiveVent" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>PTCA</label>
+                        <select name="ptca" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>CABG</label>
+                        <select name="cabg" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="otherProcedures">Other:</label>
+                        <input type="text" id="otherProcedures" name="otherProcedures">
+                    </div>
+                </div>
+            </div>
+            <!-- Outcomes Section -->
+            <div class="subsection">
+                <h3>Out-comes:</h3>
+                <h4>Clinical:</h4>
+                <div class="outcomes-grid">
+                    <div class="checkbox-group">
+                        <label>Death</label>
+                        <select name="death" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>STEMI for NONSTEMI subjects</label>
+                        <select name="stemiForNonstemi" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>Re-MI for STEMI subjects</label>
+                        <select name="reMiForStemi" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>Revascularization for recurrent ischemia</label>
+                        <select name="revascularization" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>CVA-thrombotic</label>
+                        <select name="cvaThrombotic" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>CVA-hemorrhagic</label>
+                        <select name="cvaHemorrhagic" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="checkbox-group">
+                        <label>Major Bleeding</label>
+                        <select name="majorBleeding" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="otherOutcomes">Any other:</label>
+                        <input type="text" id="otherOutcomes" name="otherOutcomes">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Discharge Medications (added) -->
+            <div class="subsection">
+                <h3>Discharge Medications:</h3>
+                <div class="medications-grid">
+                    <div class="form-group">
+                        <label>Beta-blocker</label>
+                        <select name="dis_betaBlocker" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Calcium-channel blocker</label>
+                        <select name="dis_calciumBlocker" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Nitrate</label>
+                        <select name="dis_nitrate" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Nicorandil</label>
+                        <select name="dis_nicorandil" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Ivabradine</label>
+                        <select name="dis_ivabradine" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Ranozolidine</label>
+                        <select name="dis_ranozolidine" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Trimetazidine</label>
+                        <select name="dis_trimetazidine" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Aspirin</label>
+                        <select name="dis_aspirin" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Clopidogrel</label>
+                        <select name="dis_clopidogrel" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Prasugrel</label>
+                        <select name="dis_prasugrel" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Ticagrelor</label>
+                        <select name="dis_ticagrelor" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Statin</label>
+                        <select name="dis_statin" class="choice-select">
+                                <option value="">Select</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Dose:</label>
+                        <select name="dis_statinDose" class="choice-select">
+                                <option value="">Select Dose</option>
+                                <option value="10">10 mg</option>
+                                <option value="20">20 mg</option>
+                                <option value="40">40 mg</option>
+                                <option value="80">80 mg</option>
+                            </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="dis_otherMeds">Any Other:</label>
+                        <input type="text" id="dis_otherMeds" name="dis_otherMeds" placeholder="Specify other medications">
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="form-actions">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

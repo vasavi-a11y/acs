@@ -1,0 +1,1013 @@
+/* Modern Stylish Theme */
+
+:root {
+    --primary: #2c3e50;
+    --primary-light: #34495e;
+    --accent: #3498db;
+    --accent-light: #5dade2;
+    --success: #2ecc71;
+    --warning: #f1c40f;
+    --danger: #e74c3c;
+    --gray-light: #f5f6fa;
+    --gray: #dcdde1;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --gradient: linear-gradient(135deg, var(--primary), var(--accent));
+}
+
+body {
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background: #f0f2f5;
+    color: var(--primary);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+
+/* Section Styles */
+
+.section {
+    margin-bottom: 40px;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.section:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+    color: var(--primary);
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--accent);
+    font-size: 24px;
+    font-weight: 600;
+    position: relative;
+}
+
+.section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: var(--gradient);
+}
+
+.subsection {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+.subsection h3 {
+    color: #000;
+    margin-bottom: 15px;
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+
+/* Form Grid Layout */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+
+/* Demographic Section Specific Layout */
+
+.demographic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    background: var(--gray-light);
+    border-radius: 12px;
+}
+
+.demographic-grid .form-group {
+    position: relative;
+    margin: 0;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.demographic-grid .form-group:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.demographic-grid .form-group label {
+    flex: 0 0 140px;
+    margin: 0;
+    color: var(--primary);
+    font-weight: 500;
+    padding-right: 15px;
+    white-space: nowrap;
+}
+
+.demographic-grid .form-group input,
+.demographic-grid .form-group select {
+    flex: 1;
+    min-width: 0;
+    padding: 5px 10px;
+    border: 1px solid #000;
+    font-family: Times New Roman, serif;
+    font-size: 14px;
+}
+
+.demographic-grid .form-group:nth-child(odd) {
+    border-right: 1px solid #000;
+}
+
+.demographic-grid .form-group:not(:last-child):not(:nth-last-child(2)) {
+    border-bottom: 1px solid #000;
+}
+
+
+/* Input with unit styling */
+
+.input-with-unit {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.input-with-unit input {
+    flex: 1;
+}
+
+.unit {
+    color: var(--text-dark);
+    font-size: 0.9em;
+    padding-right: 5px;
+}
+
+
+/* Required field indicator */
+
+label.required::after {
+    content: "*";
+    color: var(--danger-color);
+    margin-left: 4px;
+}
+
+
+/* Hover effect for form groups */
+
+.demographic-grid .form-group:hover {
+    border-color: var(--secondary-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Focus styles */
+
+.demographic-grid .form-group input:focus,
+.demographic-grid .form-group select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 2px rgba(82, 171, 152, 0.1);
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    background: white;
+    padding: 12px 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--primary);
+    font-weight: 500;
+    font-size: 0.95em;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(82, 171, 152, 0.1);
+}
+
+
+/* Checkbox Grid Layout */
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.checkbox-group:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.choice-select {
+    padding: 8px 15px;
+    border: 2px solid var(--accent);
+    border-radius: 8px;
+    background-color: white;
+    font-size: 14px;
+    color: var(--primary);
+    cursor: pointer;
+    min-width: 120px;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%232c3e50' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 30px;
+    transition: all 0.3s ease;
+}
+
+.choice-select:hover {
+    border-color: var(--accent-light);
+}
+
+.choice-select:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.choice-select option {
+    padding: 8px;
+    font-size: 14px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 10px;
+}
+
+
+/* Risk Stratification Styles */
+
+.risk-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.risk-item {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+}
+
+.points {
+    font-weight: bold;
+    color: #000;
+    background-color: #fff;
+    padding: 2px 8px;
+    border: 1px solid #000;
+}
+
+.total-score {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #fff;
+    color: #000;
+    border: 2px solid #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+
+/* Form Actions */
+
+.form-actions {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+button[type="submit"] {
+    background: var(--gradient);
+    color: white;
+}
+
+button[type="reset"] {
+    background: white;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient( 120deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: 0.5s;
+}
+
+button:hover::before {
+    left: 100%;
+}
+
+
+/* Responsive Design */
+
+
+/* Risk Level Colors */
+
+.score-low {
+    color: var(--success-color);
+}
+
+.score-moderate {
+    color: var(--warning-color);
+}
+
+.score-high {
+    color: var(--danger-color);
+}
+
+
+/* Required Field Indicator */
+
+.form-group label.required::after {
+    content: "*";
+    color: var(--danger-color);
+    margin-left: 4px;
+}
+
+
+/* Invalid Input Styling */
+
+.invalid {
+    border-color: var(--danger-color) !important;
+    background-color: rgba(235, 87, 87, 0.05);
+}
+
+
+/* Loading State */
+
+button[disabled] {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    .form-grid,
+    .checkbox-grid,
+    .risk-grid {
+        grid-template-columns: 1fr;
+    }
+    .risk-item {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .form-actions {
+        flex-direction: column;
+    }
+    button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1200px) {
+    .demographic-grid,
+    .treatment-section .treatment-grid,
+    .ecg-grid,
+    .outcomes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .demographic-grid,
+    .treatment-section .treatment-grid,
+    .ecg-grid,
+    .outcomes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Diagnostic Procedures Styles */
+
+.diagnostic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+.diagnostic-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.diagnostic-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.diagnostic-item label {
+    flex: 1;
+    margin: 0;
+    padding-right: 15px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.diagnostic-item select,
+.diagnostic-item input[type="text"] {
+    width: 120px;
+    margin: 0;
+}
+
+.diagnostic-item:last-child {
+    grid-column: 1 / -1;
+}
+
+.diagnostic-item:last-child input[type="text"] {
+    width: 100%;
+    max-width: 300px;
+}
+
+
+/* Reports Section Styles */
+
+.ecg-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 15px;
+    background: var(--gray-light);
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.ecg-grid .form-group {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 12px 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.ecg-grid .form-group label {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.ecg-grid .form-group input,
+.ecg-grid .form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+}
+
+.ecg-grid .form-group .input-with-unit {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ecg-grid .form-group .input-with-unit input {
+    flex: 1;
+}
+
+.ecg-grid .form-group .unit {
+    color: var(--primary);
+    font-size: 0.9em;
+    white-space: nowrap;
+}
+
+.wide-select {
+    min-width: 180px;
+}
+
+
+/* Blood Investigations Styles */
+
+.investigations-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 10px;
+    background: var(--gray-light);
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+.investigations-grid .form-group {
+    position: relative;
+    margin: 0;
+    background: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 32px;
+    width: 100%;
+    gap: 8px;
+}
+
+.investigations-grid .form-group input {
+    width: 120px;
+    padding: 4px 8px;
+    height: 28px;
+    font-size: 0.9em;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+    margin-left: auto;
+}
+
+.investigations-grid .form-group input:focus {
+    border-color: var(--accent);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+}
+
+.investigations-grid .form-group label {
+    flex: 0 0 auto;
+    margin: 0;
+    color: var(--primary);
+    font-weight: 500;
+    white-space: nowrap;
+    font-size: 0.9em;
+    min-width: 60px;
+}
+
+.investigations-grid .form-group .input-with-unit {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.investigations-grid .form-group .unit {
+    font-size: 0.85em;
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+@media (max-width: 1200px) {
+    .investigations-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .investigations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .investigations-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Angiogram Styles */
+
+.angio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+
+/* Procedures Styles */
+
+.procedures-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+.procedures-grid .checkbox-group {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+
+/* Outcomes Styles */
+
+.outcomes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 15px;
+    background: var(--gray-light);
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.outcomes-grid .checkbox-group {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.subsection h4 {
+    color: var(--primary);
+    margin: 15px 0 10px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* Echo Report Styles */
+
+.subsection textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    background: white;
+    min-height: 100px;
+    resize: vertical;
+    font-family: inherit;
+    margin-top: 10px;
+}
+
+.subsection textarea:focus {
+    outline: none;
+    border-color: var(--accent-light);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+
+/* Echo fields layout */
+
+.echo-fields {
+    margin-top: 12px;
+    display: grid;
+    gap: 12px;
+}
+
+.echo-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    align-items: center;
+}
+
+.echo-row .form-group {
+    margin: 0;
+    background: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.echo-row .form-group label {
+    margin: 0;
+    font-weight: 600;
+    color: var(--primary-light);
+    flex: 0 0 140px;
+}
+
+.echo-row .form-group input,
+.echo-row .form-group select {
+    flex: 1 1 auto;
+    padding: 8px;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    width: auto;
+}
+
+.echo-row .form-group input[type="number"] {
+    max-width: 120px;
+}
+
+.echo-row .input-with-unit {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.echo-row .unit {
+    white-space: nowrap;
+}
+
+
+/* Treatment Strategy Styles */
+
+.treatment-options {
+    margin-bottom: 20px;
+}
+
+.pami-details,
+.thrombolysis-details {
+    background: var(--gray-light);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.stent-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.stent-dimensions {
+    display: flex;
+    gap: 10px;
+}
+
+.stent-dimensions input {
+    flex: 1;
+}
+
+.procedure-result {
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+
+/* Medications Grid */
+
+.medications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.heparin-options {
+    margin: 15px 0;
+}
+
+.statin-section {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin: 15px 0;
+}
+
+.drug-selection {
+    margin: 15px 0;
+}
+
+.choice-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+select[multiple] {
+    height: auto;
+    min-height: 100px;
+}
+
+.note {
+    font-size: 0.85em;
+    color: var(--primary-light);
+    margin-left: 10px;
+}
+
+
+/* Print Styles */
+
+@media print {
+    body {
+        background: white;
+    }
+    .container {
+        box-shadow: none;
+        padding: 0;
+    }
+    button {
+        display: none;
+    }
+}
+
+.treatment-section .treatment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: start;
+    margin: 15px 0;
+    padding: 15px;
+    background: var(--gray-light);
+    border-radius: 8px;
+}
+
+.treatment-section .form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 14px;
+}
+
+.treatment-section .form-group label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--primary-light);
+}
+
+.treatment-section .form-group input,
+.treatment-section .form-group select {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.treatment-section .input-with-unit {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+
+/* Responsive mobile-friendly overrides - added at end to be specific */
+
+@media (max-width: 900px) {
+    /* container spacing */
+    .container {
+        padding: 18px;
+        border-radius: 12px;
+    }
+    /* collapse multi-column grids into a single column for better reading */
+    .medications-grid,
+    .investigations-grid,
+    .echo-fields,
+    .echo-row,
+    .form-grid,
+    .diagnostic-grid,
+    .checkbox-grid,
+    .risk-grid {
+        grid-template-columns: 1fr !important;
+    }
+    /* stack label above input for all form-groups on small screens */
+    .form-group,
+    .checkbox-group,
+    .diagnostic-item {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+        padding: 10px !important;
+        min-height: 0 !important;
+    }
+    /* labels flow normally and wrap if needed */
+    .form-group label,
+    .checkbox-group label,
+    .diagnostic-item label {
+        display: block;
+        margin-bottom: 4px;
+        white-space: normal;
+    }
+    /* controls full width and larger touch targets */
+    .form-group input,
+    .form-group select,
+    .form-group textarea,
+    .checkbox-group select,
+    .diagnostic-item select,
+    .diagnostic-item input {
+        width: 100% !important;
+        min-height: 44px !important;
+        padding: 10px 12px !important;
+        box-sizing: border-box !important;
+        max-width: none !important;
+    }
+    /* make buttons easy to tap */
+    .form-actions {
+        flex-direction: column;
+    }
+    .form-actions button {
+        width: 100%;
+        padding: 14px 16px;
+        font-size: 1rem;
+    }
+}
+
+
+/* extra small phones: ensure minimal paddings and readable font sizes */
+
+@media (max-width: 420px) {
+    body {
+        font-size: 15px;
+    }
+    .container {
+        padding: 12px;
+    }
+    .subsection {
+        padding: 10px;
+    }
+}
